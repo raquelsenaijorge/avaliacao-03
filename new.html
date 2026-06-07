@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>dash.io | Cadastrar</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' fill='%23ffcc00' viewBox='0 0 24 24'><path d='M14 4h4v2h-4zm-4-2h4v2h-4zM6 8h4v2H6zm0 10h4v2H6zm4-8h4v2h-4zm0 10h4v2h-4zm4-12h4v2h-4zm0 10h4v2h-4zM6 4h4v2H6zM2 6h4v2H2zm0 10h4v2H2zM18 6h4v2h-4zm0 10h4v2h-4z'/><path d='M2 6h2v12H2zm18 0h2v12h-2zm-8 6h2v8h-2z'/></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-follower"></div>
+
+    <header class="os-header">
+        <div class="logo">DASH.IO</div>
+        <nav>
+            <a href="index.html" class="nav-btn">INICIO</a>
+            <a href="produto.html" class="nav-btn">JOGOS</a>
+            <a href="login.html" class="nav-btn">ENTRAR</a>
+            <a href="new.html" class="nav-btn active">CADASTRAR</a>
+        </nav>
+    </header>
+
+    <main class="os-container container-tela-fixa">
+        <section class="rpg-box rpg-box-form">
+            <div class="rpg-box-blue" style="text-align: center; margin-bottom: 2rem; margin-top: -3.5rem;">
+                <h1 style="color: #00aaff;">NOVA CONTA</h1>
+            </div>
+
+            <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div>
+                    <label style="display: block; font-size: 0.6rem; margin-bottom: 0.5rem; color: #aaa;">CRIAR USUARIO:</label>
+                    <input type="text" class="rpg-input" required placeholder="JOGADOR 1">
+                </div>
+
+                <div>
+                    <label style="display: block; font-size: 0.6rem; margin-bottom: 0.5rem; color: #aaa;">ESCOLHER SENHA:</label>
+                    <input type="password" class="rpg-input" required placeholder="********">
+                </div>
+
+                <div>
+                    <label style="display: block; font-size: 0.6rem; margin-bottom: 0.5rem; color: #aaa;">CONFIRMAR SENHA:</label>
+                    <input type="password" class="rpg-input" required placeholder="********">
+                </div>
+
+                <div style="margin-top: 0.5rem;">
+                    <button type="submit" class="btn-os">INICIAR AVENTURA</button>
+                </div>
+            </form>
+
+            <p style="text-align: center; font-size: 0.55rem; margin-top: 1.5rem; color: #888;">
+                JA POSSUI UMA CONTA? <a href="login.html" style="color: #00aaff; text-decoration: none;">CARREGAR CONTA</a>
+            </p>
+        </section>
+    </main>
+
+    <footer class="os-footer">
+        <span>STATUS: PRONTO</span>
+        <span>2026 DASH.IO</span>
+    </footer>
+
+    <script>
+        const cursorDot = document.querySelector('.cursor-dot');
+        const cursorFollower = document.querySelector('.cursor-follower');
+        document.addEventListener('mousemove', (e) => {
+            cursorDot.style.left = e.clientX + 'px'; cursorDot.style.top = e.clientY + 'px';
+            cursorFollower.style.left = e.clientX + 'px'; cursorFollower.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+</html>
